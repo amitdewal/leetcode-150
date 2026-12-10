@@ -3,6 +3,8 @@
  */
 package com.array.hard.findtherepeatingandmissingnumber;
 
+import java.util.HashMap;
+
 /**
  * Given an integer array nums of size n containing values from [1, n] and each
  * value appears exactly once in the array, except for A, which appears twice
@@ -37,6 +39,10 @@ public class Main {
 		int[] result = main.findMissingRepeatingNumbers(nums);
 		System.out.println("Repeating number: " + result[0]);
 		System.out.println("Missing number: " + result[1]);
+		int[] missingRepeatingNumbersVersionTwo = main.findMissingRepeatingNumbersVersionTwo(nums);
+		System.out.println("Repeating number: " + missingRepeatingNumbersVersionTwo[0]);
+		System.out.println("Missing number: " + missingRepeatingNumbersVersionTwo[1]);
+		
 
 	}
 
@@ -65,6 +71,36 @@ public class Main {
 
 		return new int[] { repeating, missing };
 
+	}
+
+	public  int[] findMissingRepeatingNumbersVersionTwo(int[] nums) {
+
+		HashMap<Integer, Integer> map = new HashMap<Integer, Integer>();
+         int n = nums.length;
+         
+         int repeating =-1;
+         int missing = -1;
+		for (int i = 0; i < n; i++) {
+
+			map.put(nums[i], map.getOrDefault(nums[i], 0) + 1);
+		}
+		
+		for (int i = 1; i <= n; i++) {
+			
+			int frequency = map.getOrDefault(i, 0);
+			
+			if (frequency ==2) {
+				repeating=i;
+				
+			}
+			if (frequency==0) {
+				missing=i;
+				
+			}
+			
+		}
+
+		return new int [] {repeating,missing};
 	}
 
 }

@@ -4,7 +4,6 @@
 package com.array.twodimension.basic;
 
 import java.util.Arrays;
-import java.util.Iterator;
 
 /**
  * 

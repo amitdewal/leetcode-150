@@ -3,8 +3,6 @@
  */
 package com.sorting.insertionSorting;
 
-import java.util.Iterator;
-
 /**
  * 
  */

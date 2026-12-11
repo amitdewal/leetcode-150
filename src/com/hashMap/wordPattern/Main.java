@@ -4,7 +4,6 @@
 package com.hashMap.wordPattern;
 
 import java.util.HashMap;
-import java.util.Iterator;
 
 /**
  * 

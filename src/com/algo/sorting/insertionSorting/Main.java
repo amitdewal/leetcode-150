@@ -1,7 +1,7 @@
 /**
  * 
  */
-package com.sorting.insertionSorting;
+package com.algo.sorting.insertionSorting;
 
 /**
  * 

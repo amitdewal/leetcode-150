@@ -1,7 +1,7 @@
 /**
  * 
  */
-package com.sorting.mergeSorting;
+package com.algo.sorting.mergeSorting;
 
 /**
  * 

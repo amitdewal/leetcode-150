@@ -1,7 +1,7 @@
 /**
  * 
  */
-package com.sorting.selectionSort;
+package com.algo.sorting.selectionSort;
 
 /**
  * Start from the first index of the array.

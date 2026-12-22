@@ -1,7 +1,7 @@
 /**
  * 
  */
-package com.sorting.bubbleSort;
+package com.algo.sorting.bubbleSort;
 
 import java.util.Arrays;
 

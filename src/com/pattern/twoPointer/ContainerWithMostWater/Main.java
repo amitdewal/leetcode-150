@@ -1,7 +1,7 @@
 /**
  * 
  */
-package com.twoPointer.ContainerWithMostWater;
+package com.pattern.twoPointer.ContainerWithMostWater;
 
 /**
  * 

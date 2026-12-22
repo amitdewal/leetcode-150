@@ -1,7 +1,7 @@
 /**
  * 
  */
-package com.slidingwindow.MinimumSizeSubarraySum;
+package com.pattern.slidingwindow.MinimumSizeSubarraySum;
 
 /**
  * 

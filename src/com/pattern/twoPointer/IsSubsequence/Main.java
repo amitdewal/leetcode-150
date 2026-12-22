@@ -1,7 +1,7 @@
 /**
  * 
  */
-package com.twoPointer.IsSubsequence;
+package com.pattern.twoPointer.IsSubsequence;
 
 /**
  * 

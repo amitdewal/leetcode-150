@@ -1,7 +1,7 @@
 /**
  * 
  */
-package com.slidingwindow.SubstringwithConcatenationofAllWords;
+package com.pattern.slidingwindow.SubstringwithConcatenationofAllWords;
 
 import java.util.ArrayList;
 import java.util.HashMap;

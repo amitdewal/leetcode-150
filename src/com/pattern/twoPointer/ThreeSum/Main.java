@@ -1,4 +1,4 @@
-package com.twoPointer.ThreeSum;
+package com.pattern.twoPointer.ThreeSum;
 
 import java.util.ArrayList;
 import java.util.Arrays;

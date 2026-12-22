@@ -1,4 +1,4 @@
-package com.twoPointer.ValidPalindrome;
+package com.pattern.twoPointer.ValidPalindrome;
 
 public class Main {
 

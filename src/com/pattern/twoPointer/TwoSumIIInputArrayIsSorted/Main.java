@@ -1,7 +1,7 @@
 /**
  * 
  */
-package com.twoPointer.TwoSumIIInputArrayIsSorted;
+package com.pattern.twoPointer.TwoSumIIInputArrayIsSorted;
 
 /**
  * 

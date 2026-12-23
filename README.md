@@ -1,137 +1,200 @@
-# LeetCode 150 – DSA Preparation in Java
+# DSA Preparation in Java
 
-A structured collection of my solutions to the **[LeetCode Top Interview 150](https://leetcode.com/studyplan/top-interview-150/)** study plan, implemented using Java.
+A structured Java repository for my Data Structures and Algorithms preparation using two study plans:
 
-The goal of this repository is not just to solve problems, but to understand problem-solving patterns, improve algorithmic thinking, and prepare for technical interviews at product-based companies.
+- **[LeetCode Top Interview 150](https://leetcode.com/studyplan/top-interview-150/)** — focused practice on common interview problems and patterns.
+- **[Striver A2Z DSA Course/Sheet](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/)** — a topic-by-topic path to build DSA fundamentals from the basics to advanced problem solving.
+
+I am following both tracks together. Some concepts and problems overlap, but I use each sheet for a different purpose: LeetCode 150 for interview-focused practice and Striver A2Z for structured topic coverage.
+
+The goal is not simply to increase the number of solved problems. It is to understand the logic, recognize patterns, compare approaches, and become better at solving unfamiliar problems.
 
 ## Goals
 
 - Build strong Data Structures and Algorithms fundamentals.
-- Understand common coding interview patterns.
-- Improve problem-solving and analytical thinking.
-- Write clean, optimized, and readable Java code.
-- Understand time and space complexity.
-- Maintain a revision-friendly collection of solutions.
+- Follow both LeetCode 150 and Striver A2Z in a consistent way.
+- Understand brute-force solutions before moving to optimized approaches.
+- Recognize reusable problem-solving patterns.
+- Write clean, readable, and efficient Java code.
+- Analyze time and space complexity.
+- Keep notes and solutions easy to revise before interviews.
 
 ## Tech Stack
 
 - **Language:** Java
-- **IDE:** Spring Tool Suite (STS) / VS Code
-- **Platform:** LeetCode
-- **Focus:** DSA, Problem Solving, Interview Preparation
+- **Java version:** 21
+- **IDE:** Spring Tool Suite (STS) / IntelliJ IDEA / VS Code
+- **Practice platforms:** LeetCode and Striver A2Z
+- **Focus:** DSA, problem-solving, and technical interview preparation
 
-## Progress Tracker
+## Study Plans
 
-| Category | Problems | Status |
-|---|---:|---|
-| Array / String | — | In Progress |
-| Two Pointers | — | Pending |
-| Sliding Window | — | Pending |
-| Matrix | — | Pending |
-| Hashmap | — | In Progress |
-| Intervals | — | Pending |
-| Stack | — | Pending |
-| Linked List | — | Pending |
-| Binary Tree General | — | Pending |
-| Binary Tree BFS | — | Pending |
-| Binary Search Tree | — | Pending |
-| Graph General | — | Pending |
-| Graph BFS | — | Pending |
-| Trie | — | Pending |
-| Backtracking | — | Pending |
-| Divide & Conquer | — | Pending |
-| Kadane's Algorithm | — | Pending |
-| Binary Search | — | Pending |
-| Heap / Priority Queue | — | Pending |
-| Bit Manipulation | — | Pending |
-| Math | — | Pending |
-| 1D DP | — | Pending |
-| Multidimensional DP | — | Pending |
+### 1. LeetCode Top Interview 150
 
-## Problems Solved
+I use this track to practice frequently asked interview problems and strengthen my ability to apply known patterns.
 
-### 1. Array / String
-Coming soon.
+Progress is tracked by the LeetCode study-plan topics:
 
-### 2. Two Pointers
-Coming soon.
+| Topic | Status |
+|---|---|
+| Array / String | In Progress |
+| Two Pointers | Pending |
+| Sliding Window | Pending |
+| Matrix | Pending |
+| Hashmap | In Progress |
+| Intervals | Pending |
+| Stack | Pending |
+| Linked List | Pending |
+| Binary Tree General | Pending |
+| Binary Tree BFS | Pending |
+| Binary Search Tree | Pending |
+| Graph General | Pending |
+| Graph BFS | Pending |
+| Trie | Pending |
+| Backtracking | Pending |
+| Divide & Conquer | Pending |
+| Kadane's Algorithm | Pending |
+| Binary Search | In Progress |
+| Heap / Priority Queue | Pending |
+| Bit Manipulation | Pending |
+| Math | Pending |
+| 1D DP | Pending |
+| Multidimensional DP | Pending |
 
-### 3. Sliding Window
-Coming soon.
+### 2. Striver A2Z DSA Sheet
 
-### 4. Matrix
-Coming soon.
+I use this track to learn DSA topic by topic, starting with the fundamentals and gradually moving to advanced topics.
 
-### 5. Hashmap
+Progress is tracked independently from LeetCode 150 so that completing an overlapping problem in one track does not accidentally mark the other track as complete.
+
+| Topic / Section | Status |
+|---|---|
+| Learn the Basics | In Progress |
+| Sorting | Pending |
+| Arrays | Pending |
+| Binary Search | In Progress |
+| Strings | Pending |
+| Linked List | Pending |
+| Recursion | Pending |
+| Bit Manipulation | Pending |
+| Stack and Queues | Pending |
+| Sliding Window and Two Pointers | Pending |
+| Heaps | Pending |
+| Greedy Algorithms | Pending |
+| Binary Trees | Pending |
+| Binary Search Trees | Pending |
+| Graphs | Pending |
+| Dynamic Programming | Pending |
+| Tries | Pending |
+
+> Update each status as you work through the corresponding section. The topic names are used as a high-level tracker; follow the current Striver sheet for its exact problem order.
+
+## Problems and Solutions
+
+Keep solutions grouped by study plan, then by topic. This makes it easier to identify which track a problem belongs to and to revise overlapping patterns.
+
+### LeetCode 150 — Current solutions
+
+#### HashMap
 
 | # | Problem | Pattern | Solution |
 |---|---|---|---|
-| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | HashMap | [View Code](./HashMap/TwoSum/) |
-| 202 | [Happy Number](https://leetcode.com/problems/happy-number/) | HashSet / Cycle Detection | [View Code](./HashMap/HappyNumber/) |
-| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | HashMap / Sorting | [View Code](./HashMap/GroupAnagrams/) |
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | HashMap | [View Code](./src/leetcode150/hashMap/TwoSum/) |
+| 202 | [Happy Number](https://leetcode.com/problems/happy-number/) | HashSet / Cycle Detection | [View Code](./src/leetcode150/hashMap/HappyNumber/) |
+| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | HashMap / Sorting | [View Code](./src/leetcode150/hashMap/GroupAnagrams/) |
 
-*Update the solution paths according to your actual project folder structure.*
+### Striver A2Z — Solutions
+
+Add solutions here as you work through the sheet.
+
+| Topic | Problem | Pattern | Solution |
+|---|---|---|---|
+| Binary Search | Add problem name | Add pattern | Add solution path |
+
+*The solution paths above are an organizational convention. Adjust them to match the actual package and folder names in the project.*
 
 ## My Problem-Solving Approach
 
 For every problem, I try to follow this process:
 
-1. **Understand the problem:** Identify inputs, outputs, and constraints.
-2. **Identify the pattern:** Recognize whether the problem involves HashMap, Two Pointers, Sliding Window, etc.
-3. **Think of brute force:** First understand the straightforward solution.
-4. **Optimize:** Find a better approach using suitable data structures and algorithms.
-5. **Dry run:** Execute the logic manually with sample inputs.
-6. **Implement:** Write clean Java code.
-7. **Analyze complexity:** Understand time and space complexity.
-8. **Revision:** Revisit problems to improve speed and understanding.
+1. **Understand the problem:** Explain the input, expected output, constraints, and edge cases in my own words.
+2. **Identify the pattern:** Decide which data structure or algorithm may apply.
+3. **Start with brute force:** Build the simplest correct approach first.
+4. **Improve the approach:** Identify repeated work and look for a more efficient solution.
+5. **Dry run:** Trace the logic manually with a small example.
+6. **Implement in Java:** Write readable code and use meaningful variable names.
+7. **Analyze complexity:** Explain time and space complexity.
+8. **Test edge cases:** Check empty input, one element, duplicates, negative values, and boundary conditions where relevant.
+9. **Revise:** Re-solve difficult problems without looking at the original solution.
 
-## Repository Structure
+## Suggested Repository Structure
 
 ```text
-leetcode-150/
+dsa-preparation/
 │
-├── ArrayString/
-├── TwoPointers/
-├── SlidingWindow/
-├── Matrix/
-├── HashMap/
-│   ├── TwoSum/
-│   ├── HappyNumber/
-│   └── GroupAnagrams/
+├── README.md
+├── dsa-preparation.iml
 │
-├── Intervals/
-├── Stack/
-├── LinkedList/
-├── BinaryTree/
-├── BinarySearchTree/
-├── Graph/
-├── Trie/
-├── Backtracking/
-├── DivideAndConquer/
-├── BinarySearch/
-├── Heap/
-├── BitManipulation/
-├── Math/
-└── DynamicProgramming/
+└── src/
+    ├── leetcode150/
+    │   ├── arrayString/
+    │   ├── twoPointers/
+    │   ├── slidingWindow/
+    │   ├── matrix/
+    │   ├── hashMap/
+    │   │   ├── TwoSum/
+    │   │   ├── HappyNumber/
+    │   │   └── GroupAnagrams/
+    │   ├── intervals/
+    │   ├── stack/
+    │   ├── linkedList/
+    │   ├── binaryTree/
+    │   ├── binarySearchTree/
+    │   ├── graph/
+    │   ├── trie/
+    │   ├── backtracking/
+    │   ├── divideAndConquer/
+    │   ├── binarySearch/
+    │   ├── heap/
+    │   ├── bitManipulation/
+    │   ├── math/
+    │   └── dynamicProgramming/
+    │
+    └── striverA2Z/
+        ├── basics/
+        ├── sorting/
+        ├── arrays/
+        ├── binarySearch/
+        ├── strings/
+        ├── linkedList/
+        ├── recursion/
+        ├── bitManipulation/
+        ├── stackAndQueues/
+        ├── slidingWindowTwoPointers/
+        ├── heaps/
+        ├── greedy/
+        ├── binaryTrees/
+        ├── binarySearchTrees/
+        ├── graphs/
+        ├── dynamicProgramming/
+        └── tries/
 ```
 
 ## Learning Philosophy
 
 > Don't memorize solutions. Understand the pattern behind the problem.
 
-I believe solving DSA is about developing logical thinking, recognizing patterns, and learning how to choose the right data structure for the right problem.
+I want to become better at reasoning through a problem, selecting an appropriate approach, and explaining why that approach works. Solving more problems is useful only when it improves that ability.
 
-This repository will evolve as I progress through all 150 problems.
+## Progress Checklist
 
-## Progress
-
-- [ ] Complete all 150 problems.
-- [ ] Revisit and revise difficult problems.
-- [ ] Improve problem-solving speed.
-- [ ] Practice explaining solutions as if in a technical interview.
+- [ ] Complete the LeetCode Top Interview 150 study plan.
+- [ ] Complete the Striver A2Z DSA sheet.
+- [ ] Revisit and re-solve difficult problems.
+- [ ] Maintain notes for important patterns and mistakes.
+- [ ] Improve the ability to explain brute-force and optimized approaches.
+- [ ] Practice discussing complexity and edge cases in interview-style explanations.
 
 ---
 
-**Consistency over perfection. One problem at a time.**
-
-⭐ If you find this repository useful, feel free to explore the solutions and share suggestions.
+**Consistency over perfection. Understand the pattern, then solve the problem.**
